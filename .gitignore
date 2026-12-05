@@ -1,0 +1,7 @@
+# Build outputs and local tooling — never committed
+out/
+out2/
+node_modules/
+tools/
+*.tar.gz
+.DS_Store

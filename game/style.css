@@ -1,0 +1,32 @@
+/* AURELIA DRIFT — page chrome around the canvas. The game itself draws
+   everything; this only centres it on a dark page. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #02040a;
+  color: #c9d4e8;
+  font-family: monospace, monospace;
+}
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  padding: 0;
+  box-sizing: border-box;
+}
+canvas {
+  width: min(1280px, 100vw);
+  height: auto;
+  display: block;
+  border: none;
+  background: #04060f;
+}
+.hint {
+  margin: 0;
+  font-size: 12px;
+  color: #7f93b8;
+  text-align: center;
+}
